@@ -24,7 +24,7 @@ $$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |\$$$ |$$ |  $$ |$$ |          \__|
   --orangeplus-sec: #ff7b00;      /* Main color (buttons, active elements) */
   --orangeplus-links: #ff7b00;    /* links color */
   --orangeplus-home-icon: url(https://i.vgy.me/qUz1dC.png);
-
+}
   /* Watermarks Filters */
   --watermark-filter-invert: 0%;
   --watermark-filter-sepia: 50%;
