@@ -1,0 +1,35 @@
+/**
+ * @name Orange+
+ * @version 0.1 beta
+ * @description Default dark Discord theme with orange accents (based on Dark+)
+ * @author Piu
+ * @source https://github.com/DevEvil99/DarkPlus-Discord-Theme
+ */
+/*
+ $$$$$$\  $$$$$$$\   $$$$$$\  $$\   $$\  $$$$$$\  $$$$$$$$\             
+$$  __$$\ $$  __$$\ $$  __$$\ $$$\  $$ |$$  __$$\ $$  _____|            
+$$ /  $$ |$$ |  $$ |$$ /  $$ |$$$$\ $$ |$$ /  \__|$$ |          $$\     
+$$ |  $$ |$$$$$$$  |$$$$$$$$ |$$ $$\$$ |$$ |$$$$\ $$$$$\      $$$$$$\   
+$$ |  $$ |$$  __$$< $$  __$$ |$$ \$$$$ |$$ |\_$$ |$$  __|     \_$$ _|   
+$$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |\$$$ |$$ |  $$ |$$ |          \__|    
+ $$$$$$  |$$ |  $$ |$$ |  $$ |$$ | \$$ |\$$$$$$  |$$$$$$$$\             
+ \______/ \__|  \__|\__|  \__|\__|  \__| \______/ \________|
+*/
+
+@import url('https://devevil99.github.io/devevil/BetterDiscordAddons/Theme/Dark+/Dark+.theme.css');
+
+:root {
+  --orangeplus-bg: #212121;
+  --orangeplus-bg2: #ff7b00;
+  --orangeplus-sec: #ff7b00;      /* Main color (buttons, active elements) */
+  --orangeplus-links: #ff7b00;    /* links color */
+  --orangeplus-home-icon: url(https://i.imgur.com/RvlNQ7k.png);
+
+  /* Watermarks Filters */
+  --watermark-filter-invert: 0%;
+  --watermark-filter-sepia: 50%;
+  --watermark-filter-saturate: 3000%;
+  --watermark-filter-hue-rotate: 25deg;
+  --watermark-filter-brightness: 85%;
+  --watermark-filter-contrast: 150%;
+}
