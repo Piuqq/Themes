@@ -1,0 +1,26 @@
+/**
+ * @name Orange+
+ * @author Piuqq
+ * @version 1.0.0
+ * @description
+ * @source https://github.com/Piuqq/Themes
+*//*
+ $$$$$$\  $$$$$$$\   $$$$$$\  $$\   $$\  $$$$$$\  $$$$$$$$\             
+$$  __$$\ $$  __$$\ $$  __$$\ $$$\  $$ |$$  __$$\ $$  _____|            
+$$ /  $$ |$$ |  $$ |$$ /  $$ |$$$$\ $$ |$$ /  \__|$$ |          $$\     
+$$ |  $$ |$$$$$$$  |$$$$$$$$ |$$ $$\$$ |$$ |$$$$\ $$$$$\      $$$$$$\   
+$$ |  $$ |$$  __$$< $$  __$$ |$$ \$$$$ |$$ |\_$$ |$$  __|     \_$$ _|   
+$$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |\$$$ |$$ |  $$ |$$ |          \__|    
+ $$$$$$  |$$ |  $$ |$$ |  $$ |$$ | \$$ |\$$$$$$  |$$$$$$$$\             
+ \______/ \__|  \__|\__|  \__|\__|  \__| \______/ \________|
+*/
+
+@import url('https://raw.githubusercontent.com/Piuqq/ThemesHolders/main/OrangeplusHolder.css');
+
+:root {
+  --orangeplus-bg: #212121;
+  --orangeplus-bg2: #302f2f;
+  --orangeplus-sec: #ff7b00;
+  --orangeplus-links: #ff7b00;
+  --orangeplus-home-icon: url(https://i.vgy.me/v0bRhi.png);
+}
