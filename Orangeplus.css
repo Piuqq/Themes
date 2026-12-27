@@ -20,7 +20,7 @@ $$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |\$$$ |$$ |  $$ |$$ |          \__|
 :root {
   --orangeplus-bg: #212121;
   --orangeplus-bg2: #302f2f;
-  --orangeplus-sec: #ff7b00;
-  --orangeplus-links: #ff7b00;
+  --orangeplus-sec: #000000;
+  --orangeplus-links: #000000;
   --orangeplus-home-icon: url(https://i.vgy.me/v0bRhi.png);
 }
