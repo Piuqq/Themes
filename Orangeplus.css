@@ -16,11 +16,15 @@ $$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |\$$$ |$$ |  $$ |$$ |          \__|
 */
 
 @import url('https://raw.githubusercontent.com/Piuqq/ThemesHolders/main/OrangeplusHolder.css');
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
 
 :root {
-  --orangeplus-bg: #212121;
-  --orangeplus-bg2: #302f2f;
-  --orangeplus-sec: #ff0000;
-  --orangeplus-links: #ff0000;
+  --orangeplus-bg: #ffca90;
+  --orangeplus-bg2: #ffca99;
+  --orangeplus-sec: #ff7b00;
+  --orangeplus-links: #ff7b00;
+  --orangeplus-typingbar: #ffb880;
+  --orangeplus-text: #212121;
+  --orangeplus-font: 'Patrick Hand', cursive;
   --orangeplus-home-icon: url(https://i.vgy.me/v0bRhi.png);
 }
