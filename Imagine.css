@@ -1,0 +1,22 @@
+/**
+ * @name Orange+
+ * @author Piuqq
+ * @version 1.0.0
+ * @description
+ * @source https://github.com/Piuqq/Themes
+*//*
+ $$$$$$\  $$$$$$$\   $$$$$$\  $$\   $$\  $$$$$$\  $$$$$$$$\             
+$$  __$$\ $$  __$$\ $$  __$$\ $$$\  $$ |$$  __$$\ $$  _____|            
+$$ /  $$ |$$ |  $$ |$$ /  $$ |$$$$\ $$ |$$ /  \__|$$ |          $$\     
+$$ |  $$ |$$$$$$$  |$$$$$$$$ |$$ $$\$$ |$$ |$$$$\ $$$$$\      $$$$$$\   
+$$ |  $$ |$$  __$$< $$  __$$ |$$ \$$$$ |$$ |\_$$ |$$  __|     \_$$ _|   
+$$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |\$$$ |$$ |  $$ |$$ |          \__|    
+ $$$$$$  |$$ |  $$ |$$ |  $$ |$$ | \$$ |\$$$$$$  |$$$$$$$$\             
+ \______/ \__|  \__|\__|  \__|\__|  \__| \______/ \________|
+*/
+
+@import url("https://raw.githubusercontent.com/Piuqq/ThemesHolders/main/ImagineHolder.css");
+
+:root {
+    --orange-bg: url("https://raw.githubusercontent.com/Piuqq/Themes/main/background.png");
+}
